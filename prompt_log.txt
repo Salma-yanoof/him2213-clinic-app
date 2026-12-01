@@ -16,3 +16,27 @@ Outcome: Codex prepared an AI-assisted README draft, this assistance record, .gi
 
 TEAM ACTION
 Recover actual prompts from Replit history where possible, recording each main prompt and what happened. If history cannot be recovered, state that honestly and consult the instructor. Replace the AI-assisted README with a team-written version as required by the assessment.
+
+RECOVERED REPLIT PROMPT HISTORY.
+Prompt 1: Application Creation
+Prompt: Build a text-based console app in Python only. Do not build a website or web page.
+Replit response: Created four Python modules, CSV persistence, fake UAE records, appointments, search, sorting, and teaching triage; syntax and startup checked.
+
+Prompt 2: Design Improvement
+Prompt: use this please
+Selected option: Adapt to Python console
+Replit response: Adapted the selected design into text panels, grouped menus, and record-based progress; output checks and console startup passed.
+
+Prompt 3: Team Name Correction
+Prompt: Salma-Yanoof Waad-alkarbi this are the two names to be used rectify please
+Replit response: Updated the console header, module names, and imports; confirmed the app starts.
+
+Prompt 4: Console Troubleshooting
+Prompt excerpt: If applicable, propose a fix immediately.
+Replit response: The likely issue is input not reaching the running program, rather than option 2 itself.
+Recommended command: python3 -u main.py
+Verification: Option 2 has been verified to display all three records.
+
+Prompt 5: Preview Request
+Prompt excerpt: can we get this in preview
+Replit response: This is the design mockup; your Python console app remains separate.
