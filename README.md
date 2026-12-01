@@ -35,9 +35,10 @@ Appointment slots run daily from 09:00 through 16:30 in half-hour intervals, wit
 - main.py: startup, main menu, patient selection, and applying saved changes.
 - salma_yanoof_functions.py: Patient class, validated input, registration, and demonstration records.
 - waad_alkarbi_functions.py: CSV loading/saving, lookup, searching, and sorting.
-- member3_functions.py: console output, appointment validation/booking, and educational categories. The supplied file contains a third-member placeholder; actual ownership has not been established.
+- clinic_visit_functions.py: console output, appointment validation/booking, and educational categories. The supplied file contains a third-member placeholder; actual ownership has not been established.
 - clinic_records.csv: three explicitly fictional demonstration records.
-- prompt_log.txt: available AI-assistance record and disclosure of unavailable Replit history.
+- prompt_log.txt: Recovered Replit prompt excerpts, responses, troubleshooting history, and AI assistance disclosure.
+ 
 
 ## Course concepts and locations
 
@@ -46,10 +47,10 @@ Appointment slots run daily from 09:00 through 16:30 in half-hour intervals, wit
 | int, float, str, bool | salma_yanoof_functions.py: Patient.__init__, read_integer, read_fee |
 | Strings and methods | salma_yanoof_functions.py: read_text, next_fake_id; waad_alkarbi_functions.py: search_records |
 | if, elif, else | main.py: main; waad_alkarbi_functions.py: sort_records |
-| for loop | member3_functions.py: display_records; waad_alkarbi_functions.py: load_records |
+| for loop | clinic_visit_functions.py: display_records; waad_alkarbi_functions.py: load_records |
 | while loop | main.py: main; salma_yanoof_functions.py: read_integer |
 | Lists | salma_yanoof_functions.py: create_demo_patients; waad_alkarbi_functions.py: load_records |
-| Dictionaries | salma_yanoof_functions.py: Patient.to_dict; member3_functions.py: assign_triage |
+| Dictionaries | salma_yanoof_functions.py: Patient.to_dict; clinic_visit_functions.py: assign_triage |
 | Functions with parameters and return values | read_integer, register_patient, load_records, search_records, sort_records, book_appointment |
 | try and except | salma_yanoof_functions.py: read_integer, read_fee; waad_alkarbi_functions.py: load_records, save_records |
 | File input/output | waad_alkarbi_functions.py: load_records, save_records |
@@ -65,6 +66,6 @@ The app loads clinic_records.csv beside main.py. If absent, it creates three fic
 
 An assistant review on 30 November 2026 checked CSV loading and round-trip saving, name and ID searches, sorting, invalid age and fee recovery, invalid ID rejection, future booking, double-booking rejection, category assignment, malformed CSV rejection, and an invalid-menu/view/exit console session. These checks passed. They are assistant checks and do not constitute historical team testing evidence or complete end-to-end coverage.
 
-The four Python files and CSV were supplied in project.zip and retained unchanged. This README, prompt_log.txt, .gitignore, and .replit were prepared with Codex assistance. The original Replit prompts and individual contribution history were not supplied. File names are not proof of authorship.
+The four Python files and CSV were supplied in project.zip and retained unchanged. This README, prompt_log.txt, .gitignore, and .replit were prepared with Codex assistance.The original Replit prompt excerpts have been recovered, but the individual contribution history remains incomplete. File names are not proof of authorship.
 
 The HIM2213 assignment requires a team-written README without AI. This AI-assisted README is a draft for the team to replace in its own words before submitting under that requirement. Each member must contribute using their own GitHub account; an upload does not recreate earlier individual commits.
