@@ -6,7 +6,7 @@ from pathlib import Path
 import tempfile
 
 from salma_yanoof_functions import Patient
-from member3_functions import parse_appointment
+from clinic_visit_functions import parse_appointment
 
 
 CSV_FIELDS = [
