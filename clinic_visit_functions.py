@@ -1,4 +1,4 @@
-"""Third-member placeholder: appointments, educational triage, and output."""
+"""Shared clinic visit functions: appointments, educational triage, and output."""
 
 from datetime import datetime, timedelta, timezone
 from textwrap import wrap

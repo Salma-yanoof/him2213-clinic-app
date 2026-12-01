@@ -12,7 +12,7 @@ from salma_yanoof_functions import create_demo_patients, read_text, register_pat
 from waad_alkarbi_functions import (
     find_patient_by_id, load_records, save_records, search_records, sort_records,
 )
-from member3_functions import (
+from clinic_visit_functions import (
     assign_triage, book_appointment, display_clinic_overview,
     display_records, display_welcome,
 )
